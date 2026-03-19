@@ -1,0 +1,151 @@
+/* =============================================================================
+ * Additional CSS Overrides
+ * =============================================================================
+ * This file contains additional CSS rules that override or extend Converse.js
+ * styles beyond what CSS variables can do.
+ * 
+ * You can add any custom CSS here to fine-tune the appearance.
+ * ============================================================================= */
+
+/* Custom scrollbar for webkit browsers */
+.conversejs.theme-custom-pink ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.conversejs.theme-custom-pink ::-webkit-scrollbar-track {
+  background: #fff0f5;
+  border-radius: 4px;
+}
+
+.conversejs.theme-custom-pink ::-webkit-scrollbar-thumb {
+  background: #f48fb1;
+  border-radius: 4px;
+}
+
+.conversejs.theme-custom-pink ::-webkit-scrollbar-thumb:hover {
+  background: #e91e63;
+}
+
+/* Custom animation for message appearance */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.conversejs.theme-custom-pink .message {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Custom styling for the chat header */
+.conversejs.theme-custom-pink .chat-head {
+  background: linear-gradient(135deg, #e91e63 0%, #f48fb1 100%);
+  border-bottom: none;
+  box-shadow: 0 2px 8px rgba(233, 30, 99, 0.3);
+}
+
+.conversejs.theme-custom-pink .chat-head .chat-title {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Custom styling for the controlbox (sidebar) */
+.conversejs.theme-custom-pink #controlbox {
+  border-right: 1px solid #f8bbd0;
+}
+
+.conversejs.theme-custom-pink #controlbox .controlbox-head {
+  background: linear-gradient(135deg, #fce4ec 0%, #fff0f5 100%);
+  border-bottom: 2px solid #f8bbd0;
+}
+
+/* Custom button styling */
+.conversejs.theme-custom-pink .btn-primary {
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.conversejs.theme-custom-pink .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(233, 30, 99, 0.4);
+}
+
+/* Custom message bubble styling */
+.conversejs.theme-custom-pink .message-box {
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.conversejs.theme-custom-pink .message-box.send {
+  background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%);
+  border-bottom-right-radius: 4px;
+}
+
+.conversejs.theme-custom-pink .message-box.receive {
+  background: #ffffff;
+  border: 1px solid #f8bbd0;
+  border-bottom-left-radius: 4px;
+}
+
+/* Custom input field styling */
+.conversejs.theme-custom-pink .chat-textarea {
+  border-radius: 20px;
+  border: 2px solid #f8bbd0;
+  padding: 10px 16px;
+  transition: border-color 0.3s ease;
+}
+
+.conversejs.theme-custom-pink .chat-textarea:focus {
+  border-color: #e91e63;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.1);
+}
+
+/* Custom presence/status indicators */
+.conversejs.theme-custom-pink .presence-online {
+  background-color: #4caf50;
+}
+
+.conversejs.theme-custom-pink .presence-away {
+  background-color: #ff9800;
+}
+
+.conversejs.theme-custom-pink .presence-dnd {
+  background-color: #f44336;
+}
+
+.conversejs.theme-custom-pink .presence-offline {
+  background-color: #9e9e9e;
+}
+
+/* Custom notification badge */
+.conversejs.theme-custom-pink .msg-unread {
+  background: linear-gradient(135deg, #e91e63 0%, #f48fb1 100%);
+  border-radius: 50%;
+  min-width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Custom tooltip styling */
+.conversejs.theme-custom-pink [data-title]:hover::after {
+  background: #e91e63;
+  color: white;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 12px;
+}

@@ -1,0 +1,35 @@
+{
+  "name": "converse-custom-theme-example",
+  "version": "1.0.0",
+  "description": "Example project showing how to create custom themes for Converse.js using webpack aliases",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "webpack --mode production",
+    "dev": "webpack serve --mode development",
+    "watch": "webpack --mode development --watch"
+  },
+  "keywords": [
+    "converse.js",
+    "xmpp",
+    "chat",
+    "theme",
+    "customization",
+    "webpack"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "converse.js": "^10.1.0"
+  },
+  "devDependencies": {
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.0",
+    "webpack-dev-server": "^4.15.0",
+    "html-webpack-plugin": "^5.5.0",
+    "css-loader": "^6.8.0",
+    "style-loader": "^3.3.0",
+    "sass": "^1.63.0",
+    "sass-loader": "^13.3.0",
+    "path": "^0.12.7"
+  }
+}

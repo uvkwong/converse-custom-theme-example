@@ -1,0 +1,146 @@
+// =============================================================================
+// Custom Theme: custom-pink
+// =============================================================================
+// This file demonstrates how to create a custom theme for Converse.js.
+// 
+// A theme is defined by a CSS rule with a selector that includes the theme name.
+// The selector must match: .conversejs.theme-{name}
+//
+// When you set theme: 'custom-pink' in the configuration, Converse adds the
+// class 'theme-custom-pink' to the converse-root element.
+// =============================================================================
+
+// Import Converse.js base styles (optional, but recommended)
+// You can also just define your own styles without importing
+
+.conversejs.theme-custom-pink {
+  // ===========================================================================
+  // PRIMARY COLORS
+  // ===========================================================================
+  --primary-color: #e91e63;           // Pink/Magenta - main brand color
+  --primary-color-light: #f48fb1;     // Light pink for hover states
+  --primary-color-dark: #c2185b;      // Dark pink for active states
+  
+  // ===========================================================================
+  // BACKGROUND COLORS
+  // ===========================================================================
+  --background-color: #fff0f5;        // Lavender blush background
+  --background-color-light: #fff5f8;  // Lighter background
+  --background-color-dark: #fce4ec;   // Slightly darker background
+  
+  // ===========================================================================
+  // TEXT COLORS
+  // ===========================================================================
+  --text-color: #4a4a4a;              // Main text color
+  --text-color-light: #757575;        // Secondary text
+  --text-color-dark: #212121;         // Emphasized text
+  --inverse-text-color: #ffffff;      // Text on dark backgrounds
+  
+  // ===========================================================================
+  // BORDER & SEPARATOR COLORS
+  // ===========================================================================
+  --border-color: #f8bbd0;            // Pink-tinted borders
+  --border-color-light: #fce4ec;      // Light borders
+  --separator-color: #f48fb1;         // Separators/dividers
+  
+  // ===========================================================================
+  // STATUS COLORS
+  // ===========================================================================
+  --success-color: #4caf50;           // Green for success states
+  --info-color: #2196f3;              // Blue for info
+  --warning-color: #ff9800;           // Orange for warnings
+  --error-color: #f44336;             // Red for errors
+  
+  // ===========================================================================
+  // CHAT-SPECIFIC COLORS
+  // ===========================================================================
+  --chat-background: #ffffff;         // Chat area background
+  --chat-text-color: #4a4a4a;         // Chat message text
+  --chat-link-color: #e91e63;         // Links in chat
+  --chat-link-hover-color: #c2185b;   // Link hover state
+  
+  // Message bubbles
+  --message-background: #fce4ec;      // Own message background
+  --message-text-color: #4a4a4a;      // Message text
+  --message-border-radius: 12px;      // Rounded message bubbles
+  
+  // ===========================================================================
+  // CONTROLBOX (SIDEBAR) COLORS
+  // ===========================================================================
+  --controlbox-background: #fff0f5;   // Sidebar background
+  --controlbox-text-color: #4a4a4a;   // Sidebar text
+  --controlbox-heading-color: #e91e63; // Sidebar headings
+  
+  // ===========================================================================
+  // BUTTON COLORS
+  // ===========================================================================
+  --button-background: #e91e63;       // Primary button
+  --button-text-color: #ffffff;       // Button text
+  --button-hover-background: #d81b60; // Button hover
+  --button-active-background: #c2185b; // Button active
+  
+  // Secondary button
+  --button-secondary-background: transparent;
+  --button-secondary-text-color: #e91e63;
+  --button-secondary-border: 1px solid #e91e63;
+  --button-secondary-hover-background: #fce4ec;
+  
+  // ===========================================================================
+  // INPUT COLORS
+  // ===========================================================================
+  --input-background: #ffffff;        // Input field background
+  --input-text-color: #4a4a4a;        // Input text
+  --input-border: 1px solid #f8bbd0;  // Input border
+  --input-focus-border: 2px solid #e91e63; // Input focus state
+  --input-placeholder-color: #9e9e9e; // Placeholder text
+  
+  // ===========================================================================
+  // MODAL/DIALOG COLORS
+  // ===========================================================================
+  --modal-background: #ffffff;        // Modal background
+  --modal-overlay: rgba(0, 0, 0, 0.5); // Modal backdrop
+  --modal-heading-color: #e91e63;     // Modal heading
+  
+  // ===========================================================================
+  // BADGE/COUNTER COLORS
+  // ===========================================================================
+  --badge-background: #e91e63;        // Notification badge
+  --badge-text-color: #ffffff;        // Badge text
+  
+  // ===========================================================================
+  // SCROLLBAR STYLING
+  // ===========================================================================
+  scrollbar-width: thin;
+  scrollbar-color: #f48fb1 #fff0f5;
+  
+  &::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  &::-webkit-scrollbar-track {
+    background: #fff0f5;
+  }
+  
+  &::-webkit-scrollbar-thumb {
+    background: #f48fb1;
+    border-radius: 4px;
+    
+    &:hover {
+      background: #e91e63;
+    }
+  }
+}
+
+// =============================================================================
+// DARK MODE VARIANT (Optional)
+// =============================================================================
+// Uncomment and customize if you want to support dark mode
+/*
+.conversejs.theme-custom-pink-dark {
+  --primary-color: #f48fb1;
+  --background-color: #1a1a2e;
+  --text-color: #e0e0e0;
+  // ... more dark mode colors
+}
+*/
